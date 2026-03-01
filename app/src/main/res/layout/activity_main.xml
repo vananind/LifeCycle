@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EDE7F6">
+
+    <Button
+        android:id="@+id/btnOpen"
+        android:layout_width="150dp"
+        android:layout_height="50dp"
+        android:text="OPEN"
+        android:textAllCaps="false"
+        android:textColor="@android:color/white"
+        android:backgroundTint="#673AB7"
+        android:layout_centerInParent="true"
+        android:onClick="openActivity"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hello World!"
+        android:textSize="16sp"
+        android:layout_below="@id/btnOpen"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"/>
+
+</RelativeLayout>
